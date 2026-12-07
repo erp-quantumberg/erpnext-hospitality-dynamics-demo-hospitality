@@ -1,6 +1,6 @@
 ### Qdynamics Demo Hospitality
 
-demo for hospitality
+demo hospitality app
 
 ### Installation
 

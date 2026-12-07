@@ -1,7 +1,7 @@
 app_name = "qdynamics_demo_hospitality"
 app_title = "Qdynamics Demo Hospitality"
-app_publisher = "vaibhav"
-app_description = "demo for hospitality"
+app_publisher = "vaibhav hirgond"
+app_description = "demo hospitality app"
 app_email = "vaibhavhirgond2004@gmail.com"
 app_license = "mit"
 
