@@ -1,0 +1,19 @@
+/*
+ * Landing page theme.
+ *
+ * This frontend uses Tailwind CSS v3, so the design tokens that were written
+ * as `@theme` variables live in `tailwind.config.js` instead. Keep any plain
+ * CSS (keyframes, resets, custom selectors) for the landing page here.
+ */
+
+@keyframes hero-bot-float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
