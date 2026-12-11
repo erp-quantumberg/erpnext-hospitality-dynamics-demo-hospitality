@@ -19,10 +19,10 @@ defineProps({
     <picture class="hero-bot-picture absolute bottom-0 left-0 z-10 block w-[100px] leading-none">
       <source media="(prefers-reduced-motion: reduce)" :srcset="stillSrc" />
       <img
-        class="hero-bot-gif block aspect-[400/432] h-auto w-full mix-blend-multiply"
+        class="hero-bot-gif block aspect-[363/402] h-auto w-full"
         :src="gifSrc"
-        width="400"
-        height="432"
+        width="363"
+        height="402"
         alt=""
         aria-hidden="true"
         loading="eager"

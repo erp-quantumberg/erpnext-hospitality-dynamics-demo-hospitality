@@ -13,8 +13,8 @@ const boot = {
   hero_width: 1600,
   hero_height: 1000,
   hero_asset_version: '0',
-  bot_asset_version: '0',
-  bot_still_asset_version: '0',
+  bot_asset_version: '1',
+  bot_still_asset_version: '1',
   bubble_asset_version: '0',
 }
 
